@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Lavinia Polvoroza | Portfolio</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+	<script src="https://cdn.tailwindcss.com"></script>
+	<style>
+		html {
+            	scroll-behavior: smooth;
+}
+	</style>
+	<script>
+		tailwind.config = {
+			theme: {
+				extend: {
+					colors: {
+						ink: "#101828",
+						sand: "#f6f1e8",
+						stone: "#ede4d5",
+						accent: "#b46a49",
+						accentDark: "#8d4f31",
+						slateWarm: "#31414f"
+					},
+					boxShadow: {
+						panel: "0 30px 80px -40px rgba(16, 24, 40, 0.45)"
+					}
+				}
+			}
+		};
+	</script>
+</head>
+<body class="min-h-screen overflow-x-hidden bg-[#f7f2ea] text-ink antialiased [font-family:Manrope,sans-serif] selection:bg-accent/20">
+
+	<!-- Background layer — pointer-events-none so it never blocks scrolling -->
+	<div class="pointer-events-none fixed inset-0 z-0">
+		<div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(180,106,73,0.2),transparent_34%),radial-gradient(circle_at_85%_20%,rgba(49,65,79,0.16),transparent_25%),linear-gradient(180deg,#fbf7f1_0%,#f2ebdf_48%,#f7f2ea_100%)]"></div>
+		<div id="spotlight" class="absolute left-0 top-0 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.5)_0%,rgba(255,255,255,0)_70%)] opacity-70 blur-2xl transition-transform duration-300 ease-out"></div>
+		<div class="absolute inset-0 bg-[linear-gradient(to_right,rgba(16,24,40,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(16,24,40,0.06)_1px,transparent_1px)] [background-size:72px_72px]"></div>
+	</div>
+
+	<!-- FIXED HEADER with scroll-aware styling -->
+	<header class="fixed top-4 left-0 right-0 z-50 px-2 sm:px-6 lg:px-6">
+		<div class="mx-auto max-w-7xl">
+			<div id="headerInner" class="rounded-[1.5rem]  px-5 py-3 transition-all duration-500 sm:px-8">
+				<div class="flex flex-wrap items-center justify-between gap-4">
+                    <h1 class="rounded-full border border-ink/10 bg-white/80 px-6 py-3 text-xl md:text-2xl font-bold tracking-tight text-ink shadow-sm [font-family:'Playfair_Display',serif]">Lavinia Polvoroza
+</h1>
+                    
+
+					<nav class="hidden md:block">
+						<ul class="flex items-center gap-2 rounded-full border border-ink/10 bg-white/80 px-3 py-2 text-sm font-semibold text-ink/65 shadow-sm">
+							<li><a class="rounded-full px-4 py-2 transition hover:bg-ink hover:text-white" href="#about">About</a></li>
+							<li><a class="rounded-full px-4 py-2 transition hover:bg-ink hover:text-white" href="#experience">Experience</a></li>
+						</ul>
+					</nav>
+
+					<a href="#contact" class="rounded-full bg-ink px-5 py-3 text-sm font-bold text-white transition hover:bg-accent">Let's Connect</a>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<!-- Page wrapper — relative + z-10 so it sits above the fixed bg -->
+	<div class="relative z-10">
+
+		<!-- pt-24 offsets content below the fixed header (~96px) -->
+		<main class="mx-auto max-w-7xl px-4 pb-5 pt-24 sm:px-6 lg:px-8 lg:pb-8 lg:pt-28">
+
+			<!-- Hero card — overflow-hidden is fine here since the header is now outside -->
+			<section class="overflow-hidden rounded-[2rem] border border-white/60 bg-white/55 shadow-panel backdrop-blur-xl">
+				<div class="grid gap-10 px-5 py-8 sm:px-8 sm:py-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:px-10 lg:py-12">
+					<div class="space-y-8 translate-y-8 opacity-0 transition-all duration-700 ease-[cubic-bezier(.2,.65,.2,1)]" data-reveal>
+						<div class="inline-flex items-center gap-3 rounded-full border border-accent/20 bg-accent/10 px-4 py-2 text-sm font-semibold text-accent">
+						<span class="h-2.5 w-2.5 rounded-full bg-accent"></span>
+						Software Test Engineer / Quality Assurance
+						</div>
+
+						<div class="space-y-5">
+							<p class="text-sm font-semibold uppercase tracking-[0.35em] text-ink/45">Software Testing • QA • IT Support</p>
+							
+							<p class="max-w-2xl text-lg leading-relaxed text-ink/70 sm:text-xl">
+								I possess strong attention to detail and problem-solving abilities, developed through various projects and hands-on experience. I am a fast learner with a genuine passion for technology, consistently seeking opportunities to broaden my knowledge and further enhance my skills.
+							</p>
+						</div>
+
+						<div class="grid gap-4 sm:grid-cols-3">
+							<div class="rounded-[1.5rem] border border-ink/10 bg-white/80 p-5 shadow-sm">
+								<p class="text-3xl font-extrabold text-ink">2+</p>
+								<p class="mt-2 text-sm font-semibold uppercase tracking-[0.2em] text-ink/50">Years of Experience</p>
+							</div>
+							<div class="rounded-[1.5rem] border border-ink/10 bg-white/80 p-5 shadow-sm">
+								<p class="text-3xl font-extrabold text-ink">QA</p>
+								<p class="mt-2 text-sm font-semibold uppercase tracking-[0.2em] text-ink/50">Quality Assurance</p>
+							</div>
+							<div class="rounded-[1.5rem] border border-ink/10 bg-white/80 p-5 shadow-sm">
+								<p class="text-3xl font-extrabold text-ink">IT</p>
+								<p class="mt-2 text-sm font-semibold uppercase tracking-[0.2em] text-ink/50">Technical Support</p>
+							</div>
+						</div>
+
+						<div class="flex flex-wrap items-center gap-4">
+							<a href="#experience" class="rounded-full bg-accent px-7 py-3 text-base font-bold text-white transition hover:bg-accentDark">View Experience</a>
+							<a href="#contact" class="rounded-full border border-ink/15 bg-white/85 px-7 py-3 text-base font-bold text-ink transition hover:border-accent hover:text-accent">Hire Me</a>
+						</div>
+					</div>
+
+					<div class="relative translate-y-8 opacity-0 transition-all duration-700 ease-[cubic-bezier(.2,.65,.2,1)]" data-reveal>
+						<div class="absolute -left-6 top-10 hidden h-32 w-32 rounded-full bg-accent/15 blur-3xl sm:block"></div>
+						<div class="absolute -right-4 bottom-16 hidden h-40 w-40 rounded-full bg-slateWarm/10 blur-3xl sm:block"></div>
+
+						<div class="relative mx-auto max-w-lg">
+							<div class="absolute inset-0 translate-x-5 translate-y-6 rounded-[2rem] bg-ink/10"></div>
+							<div id="profileCard" class="relative overflow-hidden rounded-[2.2rem] border border-white/70 bg-[linear-gradient(145deg,rgba(255,255,255,0.92),rgba(245,236,223,0.88))] p-4 shadow-panel transition-transform duration-300 ease-out will-change-transform">
+								<div class="overflow-hidden rounded-[1.8rem] border border-ink/10 min-h-[420px] bg-gradient-to-br from-stone to-sand">
+									<img src="lavinia.jpeg" alt="Portrait of Lavinia Polvoroza" class="h-full w-full object-cover transition duration-700 hover:scale-[1.03]" onerror="this.style.display='none'" />
+								</div>
+
+								<div class="absolute left-4 top-4 rounded-2xl border border-white/60 bg-white/75 px-4 py-3 backdrop-blur-md">
+								<p class="text-xs font-semibold uppercase tracking-[0.25em] text-ink/45">Core Strength</p>
+								<p class="mt-1 text-lg font-extrabold text-ink">Software Testing & QA</p>
+								</div>
+
+								<div class="absolute bottom-4 right-4 max-w-xs rounded-2xl border border-ink/10 bg-ink px-5 py-4 text-white shadow-lg">
+								<p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/60">Contact</p>
+								<p class="mt-2 text-sm leading-relaxed text-white/85">
+									Phone: +639774548957<br>Email: polvorozalavinia@gmail.com<br>Brgy. Tangub, Bacolod City, Negros Occidental, 6100
+								</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="mt-8 grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
+				<article id="about" class="translate-y-8 opacity-0 scroll-mt-24 rounded-[1.8rem] border border-white/60 bg-white/65 p-6 shadow-panel backdrop-blur-lg transition-all duration-700 ease-[cubic-bezier(.2,.65,.2,1)] sm:p-8" data-reveal>
+					<div class="flex flex-wrap items-center justify-between gap-4">
+						<div>
+							<p class="text-sm font-semibold uppercase tracking-[0.3em] text-accent">About Me</p>
+							<h3 class="mt-2 text-3xl font-extrabold [font-family:'Playfair_Display',serif] sm:text-4xl">About Me</h3>
+							</div>
+							<div class="rounded-full border border-accent/20 bg-accent/10 px-4 py-2 text-sm font-semibold text-accent">Problem Solver</div>
+							</div>
+
+							<p class="mt-6 max-w-3xl text-lg leading-relaxed text-ink/70">
+								I possess strong attention to detail and problem-solving abilities, developed through various projects and hands-on experience. I am a fast learner with a genuine passion for technology, consistently seeking opportunities to broaden my knowledge and further enhance my skills.
+							</p>
+				</article>
+
+				<article id="journey" class="translate-y-8 opacity-0 rounded-[1.8rem] border border-white/60 bg-[#23313d] p-6 text-white shadow-panel transition-all duration-700 ease-[cubic-bezier(.2,.65,.2,1)] sm:p-8" data-reveal>
+					<p class="text-sm font-semibold uppercase tracking-[0.3em] text-white/55">Education Journey</p>
+
+					<div class="mt-8 space-y-5">
+						<div class="rounded-[1.4rem] border border-white/10 bg-white/5 p-5">
+							<p class="text-xs font-semibold uppercase tracking-[0.3em] text-white/45">Bachelor of Science in Information Technology</p>
+							<p class="mt-2 text-xl font-bold">Carlos Hilado Memorial State University<br><span class='text-white/70 text-base'>(2019-2024)</span></p>
+						</div>
+						<div class="rounded-[1.4rem] border border-white/10 bg-white/5 p-5">
+							<p class="text-xs font-semibold uppercase tracking-[0.3em] text-white/45">Megumi Academy</p>
+							<p class="mt-2 text-xl font-bold">Megumi Academy<br><span class='text-white/70 text-base'>(2017-2019)</span></p>
+						</div>
+						<div class="rounded-[1.4rem] border border-white/10 bg-white/5 p-5">
+							<p class="text-xs font-semibold uppercase tracking-[0.3em] text-white/45">Trainings & Seminars</p>
+							<ul class="mt-2 text-base font-bold list-disc list-inside">
+								<li>LEANS SIX SIGMA TRAINING AND CERTIFICATION FOR SERVICE INDUSTRY (White Belt), March 16, 2026, Speaker: Rex Touzo</li>
+								<li>ISO 9001:2015 AWARENESS TRAINING, March 22, 2025, Speaker: Nydette Labargan</li>
+								<li>RACI & TEMPERAMENT TEST TRAINING, March 21, 2026, Speaker: Josh Caare</li>
+								<li>KRA/KPI AWARENESS TRAINING, March 5, 2025, Speaker: Nydette Labargan</li>
+								<li>4TH RIPPLES TRAINING CAMP FOR STUDENT LEADERS, 2021, Speaker: CHMSU Professors</li>
+							</ul>
+						</div>
+					</div>
+				</article>
+			</section>
+
+			<section id="experience" class="mt-8 translate-y-8 opacity-0 scroll-mt-24 rounded-[1.8rem] border border-white/60 bg-white/65 p-6 shadow-panel backdrop-blur-lg transition-all duration-700 ease-[cubic-bezier(.2,.65,.2,1)] sm:p-8" data-reveal>
+				<div class="flex flex-wrap items-end justify-between gap-4">
+					<div>
+						<p class="text-sm font-semibold uppercase tracking-[0.3em] text-accent">Work Experience</p>
+						<h3 class="mt-2 text-3xl font-extrabold [font-family:'Playfair_Display',serif] sm:text-4xl">Professional Experience</h3>
+						</div>
+				</div>
+
+				<div class="mt-8 grid gap-5 lg:grid-cols-2">
+					<article class="group rounded-[1.5rem] border border-ink/10 bg-white/85 p-6 transition duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-lg">
+					<p class="text-sm font-semibold uppercase tracking-[0.25em] text-accent">2024 - 2026</p>
+					<h4 class="mt-3 text-2xl font-extrabold text-ink">GC&C Group of Companies</h4>
+					<p class="mt-2 text-lg font-semibold text-ink/70">Software Test Engineer/Quality Assurance</p>
+					<p class="mt-4 text-base leading-relaxed text-ink/65">I am responsible for planning and executing manual and automated test for software applications to ensure functionality, performance, and documenting, update test cases as needed, and collaborate closely with developers, business analysts and project managers to communicate testing progress, issue, and resolution effectively.</p>
+					</article>
+
+					<article class="group rounded-[1.5rem] border border-ink/10 bg-white/85 p-6 transition duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-lg">
+					<p class="text-sm font-semibold uppercase tracking-[0.25em] text-accent">2023 - 2024</p>
+					<h4 class="mt-3 text-2xl font-extrabold text-ink">Concentrix Bacolod</h4>
+					<p class="mt-2 text-lg font-semibold text-ink/70">Advisor II</p>
+					<p class="mt-4 text-base leading-relaxed text-ink/65">I provided advisory services to clients, helping them navigate various business challenges and opportunities. I also collaborated with internal teams to ensure seamless delivery of solutions and maintained strong relationships with key stakeholders.</p>
+					</article>
+
+					<article class="group rounded-[1.5rem] border border-ink/10 bg-white/85 p-6 transition duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-lg">
+					<p class="text-sm font-semibold uppercase tracking-[0.25em] text-accent">2021</p>
+					<h4 class="mt-3 text-2xl font-extrabold text-ink">IQOR Bacolod</h4>
+					<p class="mt-2 text-lg font-semibold text-ink/70">Customer Service Representative</p>
+					<p class="mt-4 text-base leading-relaxed text-ink/65">I am responsible for providing excellent customer service by addresing customer inquiries resolving complaints and assisting with product chat support. I handle customer consern professionally and efficiently, maintain accurate recoreds of interaction and transaction and ensure customer satisfaction by delivering timely and effective solution. I also collaborate with internal teams to resolvoe complex issue, follow company policies and procedures and contribute to improving overall customer experience.</p>
+					</article>
+
+					<article class="group rounded-[1.5rem] border border-ink/10 bg-white/85 p-6 transition duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-lg">
+					<p class="text-sm font-semibold uppercase tracking-[0.25em] text-accent">2019 - 2021</p>
+					<h4 class="mt-3 text-2xl font-extrabold text-ink">Seacrest Foundation</h4>
+					<p class="mt-2 text-lg font-semibold text-ink/70">Executive Assistant / IT</p>
+					<p class="mt-4 text-base leading-relaxed text-ink/65">I am responsobile for handling and responding to emails and messages, managing schedules and appointment, and providing admininstrative support. I also perform part-time IT network admininstration tasks to help maintain and support the foundation's network systems and operations.</p>
+					</article>
+				</div>
+			</section>
+
+			<section id="contact" class="mt-8 translate-y-8 opacity-0 rounded-[1.8rem] border border-white/60 bg-[linear-gradient(135deg,#a75f41_0%,#25313c_100%)] p-6 text-white shadow-panel transition-all duration-700 ease-[cubic-bezier(.2,.65,.2,1)] sm:p-8 lg:p-10" data-reveal>
+				<div class="grid gap-8 lg:grid-cols-[1fr_0.85fr] lg:items-end">
+					
+
+					<div class="grid gap-4">
+						<div>
+							<h4>Contact Information</h4>
+						</div>
+						<div class="rounded-[1.4rem] border border-white/15 bg-white/10 p-5 backdrop-blur-sm">
+							<p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/50">Location</p>
+							<p class="mt-2 text-lg font-bold">Brgy. Tangub, Bacolod City, Negros Occidental, 6100</p>
+						</div>
+						<div class="rounded-[1.4rem] border border-white/15 bg-white/10 p-5 backdrop-blur-sm">
+							<p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/50">Phone</p>
+							<p class="mt-2 text-lg font-bold">+639774548957</p>
+						</div>
+						<div class="rounded-[1.4rem] border border-white/15 bg-white/10 p-5 backdrop-blur-sm">
+							<p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/50">Email</p>
+							<p class="mt-2 text-lg font-bold break-all">polvorozalavinia@gmail.com</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="mt-8 mb-8 rounded-[1.8rem] border border-white/60 bg-white/65 p-6 shadow-panel backdrop-blur-lg">
+				<div class="grid gap-6 lg:grid-cols-2">
+					<div>
+						<h4 class="text-xl font-bold mb-2">License/Certificates</h4>
+						<ul class="list-disc list-inside text-base">
+							<li>Lean Six Sigma White Belt Certification for Service Industry<br>
+								<span class="text-ink/60">License Number: MEM-HJ-T6VAX-XNVU<br>Exam Date: July 25, 2025<br>Release Date: July 25, 2025</span>
+							</li>
+							<li class="mt-2">Civil Service Professional<br>
+								<span class="text-ink/60">Exam Date: March 8, 2026<br>Release Date: May 5, 2026</span>
+							</li>
+						</ul>
+					</div>
+					<div>
+						<h4 class="text-xl font-bold mb-2">References</h4>
+						<ul class="list-disc list-inside text-base">
+							<li>Carlos Romarate Jr. (09164151515)</li>
+							<li>Paul Andre Balayo (09652162726)</li>
+							<li>Lindsay Dalit (09755668070)</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+			<footer class="mt-8 pb-8 text-center text-sm text-ink/35">
+			© 2026 Lavinia Polvoroza · All rights reserved
+			</footer>
+		</main>
+	</div>
+
+	<script src="portfolio.js"></script>
+</body>
+</html>
